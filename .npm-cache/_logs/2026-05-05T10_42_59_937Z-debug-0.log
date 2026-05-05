@@ -1,0 +1,502 @@
+0 verbose cli /Users/NUMTEMA/.nvm/versions/node/v20.19.4/bin/node /Users/NUMTEMA/.nvm/versions/node/v20.19.4/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:/Users/NUMTEMA/.nvm/versions/node/v20.19.4/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npmrc
+5 silly config load:file:/Users/NUMTEMA/.npmrc
+6 silly config load:file:/Users/NUMTEMA/.nvm/versions/node/v20.19.4/etc/npmrc
+7 verbose title npm install @supabase/ssr @supabase/supabase-js
+8 verbose argv "install" "@supabase/ssr" "@supabase/supabase-js"
+9 verbose logfile logs-max:10 dir:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T10_42_59_937Z-
+10 verbose logfile /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T10_42_59_937Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @supabase/ssr@*
+15 silly packumentCache full:https://registry.npmjs.org/@supabase%2fssr cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@supabase%2fssr 365ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@supabase%2fssr set size:undefined disposed:false
+18 silly fetch manifest @supabase/supabase-js@*
+19 silly packumentCache full:https://registry.npmjs.org/@supabase%2fsupabase-js cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@supabase%2fsupabase-js 414ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@supabase%2fsupabase-js set size:undefined disposed:false
+22 silly placeDep ROOT @supabase/ssr@0.10.2 OK for: durableflew-console-web@3.5.5-memory-importers want: *
+23 silly placeDep ROOT @supabase/supabase-js@2.105.3 OK for: @supabase/ssr@0.10.2 want: ^2.102.1
+24 silly placeDep ROOT @supabase/supabase-js@2.105.3 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: *
+25 silly fetch manifest cookie@^1.0.2
+26 silly packumentCache full:https://registry.npmjs.org/cookie cache-miss
+27 silly fetch manifest @supabase/auth-js@2.105.3
+28 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js cache-miss
+29 silly fetch manifest @supabase/functions-js@2.105.3
+30 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js cache-miss
+31 silly fetch manifest @supabase/postgrest-js@2.105.3
+32 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js cache-miss
+33 silly fetch manifest @supabase/realtime-js@2.105.3
+34 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js cache-miss
+35 silly fetch manifest @supabase/storage-js@2.105.3
+36 silly packumentCache full:https://registry.npmjs.org/@supabase%2fstorage-js cache-miss
+37 silly fetch manifest @supabase/auth-js@2.105.3
+38 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js cache-miss
+39 http fetch GET 200 https://registry.npmjs.org/cookie 132ms (cache miss)
+40 silly packumentCache full:https://registry.npmjs.org/cookie set size:undefined disposed:false
+41 silly fetch manifest @supabase/functions-js@2.105.3
+42 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js cache-miss
+43 http fetch GET 200 https://registry.npmjs.org/@supabase%2ffunctions-js 210ms (cache miss)
+44 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js set size:undefined disposed:false
+45 silly fetch manifest @supabase/postgrest-js@2.105.3
+46 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js cache-miss
+47 http fetch GET 200 https://registry.npmjs.org/@supabase%2ffunctions-js 373ms (cache miss)
+48 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js set size:undefined disposed:false
+49 silly fetch manifest @supabase/realtime-js@2.105.3
+50 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js cache-miss
+51 http fetch GET 200 https://registry.npmjs.org/@supabase%2fstorage-js 433ms (cache miss)
+52 silly packumentCache full:https://registry.npmjs.org/@supabase%2fstorage-js set size:undefined disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/@supabase%2fauth-js 455ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js set size:undefined disposed:false
+55 http fetch GET 200 https://registry.npmjs.org/@supabase%2fauth-js 471ms (cache miss)
+56 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js set size:undefined disposed:false
+57 http fetch GET 200 https://registry.npmjs.org/@supabase%2fpostgrest-js 520ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js set size:undefined disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/@supabase%2frealtime-js 555ms (cache miss)
+60 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js set size:undefined disposed:false
+61 http fetch GET 200 https://registry.npmjs.org/@supabase%2fpostgrest-js 250ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js set size:undefined disposed:false
+63 http fetch GET 200 https://registry.npmjs.org/@supabase%2frealtime-js 237ms (cache miss)
+64 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js set size:undefined disposed:false
+65 silly placeDep ROOT cookie@1.1.1 OK for: @supabase/ssr@0.10.2 want: ^1.0.2
+66 silly placeDep ROOT @supabase/auth-js@2.105.3 OK for: @supabase/supabase-js@2.105.3 want: 2.105.3
+67 silly placeDep ROOT @supabase/functions-js@2.105.3 OK for: @supabase/supabase-js@2.105.3 want: 2.105.3
+68 silly placeDep ROOT @supabase/postgrest-js@2.105.3 OK for: @supabase/supabase-js@2.105.3 want: 2.105.3
+69 silly placeDep ROOT @supabase/realtime-js@2.105.3 OK for: @supabase/supabase-js@2.105.3 want: 2.105.3
+70 silly placeDep ROOT @supabase/storage-js@2.105.3 OK for: @supabase/supabase-js@2.105.3 want: 2.105.3
+71 silly fetch manifest @supabase/phoenix@^0.4.1
+72 silly packumentCache full:https://registry.npmjs.org/@supabase%2fphoenix cache-miss
+73 silly fetch manifest @types/ws@^8.18.1
+74 silly packumentCache full:https://registry.npmjs.org/@types%2fws cache-miss
+75 silly fetch manifest ws@^8.18.2
+76 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+77 silly fetch manifest iceberg-js@^0.8.1
+78 silly packumentCache full:https://registry.npmjs.org/iceberg-js cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/iceberg-js 42ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/iceberg-js set size:undefined disposed:false
+81 http fetch GET 200 https://registry.npmjs.org/@supabase%2fphoenix 62ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@supabase%2fphoenix set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/ws 61ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/@types%2fws 76ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@types%2fws set size:undefined disposed:false
+87 silly fetch manifest bufferutil@^4.0.1
+88 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+89 http fetch GET 200 https://registry.npmjs.org/bufferutil 50ms (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+91 silly fetch manifest utf-8-validate@>=5.0.2
+92 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 39ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+95 silly placeDep ROOT @supabase/phoenix@0.4.1 OK for: @supabase/realtime-js@2.105.3 want: ^0.4.1
+96 silly placeDep ROOT @types/ws@8.18.1 OK for: @supabase/realtime-js@2.105.3 want: ^8.18.1
+97 silly placeDep ROOT ws@8.20.0 OK for: @supabase/realtime-js@2.105.3 want: ^8.18.2
+98 silly placeDep ROOT iceberg-js@0.8.1 OK for: @supabase/storage-js@2.105.3 want: ^0.8.1
+99 silly reify moves {}
+100 silly audit bulk request {
+100 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+100 silly audit   '@img/colour': [ '1.1.0' ],
+100 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+100 silly audit   '@next/env': [ '16.2.4' ],
+100 silly audit   '@next/swc-darwin-arm64': [ '16.2.4' ],
+100 silly audit   '@next/swc-darwin-x64': [ '16.2.4' ],
+100 silly audit   '@next/swc-linux-arm64-gnu': [ '16.2.4' ],
+100 silly audit   '@next/swc-linux-arm64-musl': [ '16.2.4' ],
+100 silly audit   '@next/swc-linux-x64-gnu': [ '16.2.4' ],
+100 silly audit   '@next/swc-linux-x64-musl': [ '16.2.4' ],
+100 silly audit   '@next/swc-win32-arm64-msvc': [ '16.2.4' ],
+100 silly audit   '@next/swc-win32-x64-msvc': [ '16.2.4' ],
+100 silly audit   '@swc/helpers': [ '0.5.15' ],
+100 silly audit   '@tailwindcss/typography': [ '0.5.19' ],
+100 silly audit   '@types/debug': [ '4.1.13' ],
+100 silly audit   '@types/estree': [ '1.0.8' ],
+100 silly audit   '@types/estree-jsx': [ '1.0.5' ],
+100 silly audit   '@types/hast': [ '3.0.4' ],
+100 silly audit   '@types/mdast': [ '4.0.4' ],
+100 silly audit   '@types/ms': [ '2.1.0' ],
+100 silly audit   '@types/node': [ '25.6.0' ],
+100 silly audit   '@types/react': [ '19.2.14' ],
+100 silly audit   '@types/react-dom': [ '19.2.3' ],
+100 silly audit   '@types/unist': [ '3.0.3', '2.0.11' ],
+100 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+100 silly audit   autoprefixer: [ '10.5.0' ],
+100 silly audit   bail: [ '2.0.2' ],
+100 silly audit   'baseline-browser-mapping': [ '2.10.27' ],
+100 silly audit   browserslist: [ '4.28.2' ],
+100 silly audit   'caniuse-lite': [ '1.0.30001791' ],
+100 silly audit   ccount: [ '2.0.1' ],
+100 silly audit   'character-entities': [ '2.0.2' ],
+100 silly audit   'character-entities-html4': [ '2.1.0' ],
+100 silly audit   'character-entities-legacy': [ '3.0.0' ],
+100 silly audit   'character-reference-invalid': [ '2.0.1' ],
+100 silly audit   'client-only': [ '0.0.1' ],
+100 silly audit   clsx: [ '2.1.1' ],
+100 silly audit   'comma-separated-tokens': [ '2.0.3' ],
+100 silly audit   cssesc: [ '3.0.0' ],
+100 silly audit   csstype: [ '3.2.3' ],
+100 silly audit   debug: [ '4.4.3' ],
+100 silly audit   'decode-named-character-reference': [ '1.3.0' ],
+100 silly audit   dequal: [ '2.0.3' ],
+100 silly audit   'detect-libc': [ '2.1.2' ],
+100 silly audit   devlop: [ '1.1.0' ],
+100 silly audit   'electron-to-chromium': [ '1.5.349' ],
+100 silly audit   escalade: [ '3.2.0' ],
+100 silly audit   'escape-string-regexp': [ '5.0.0' ],
+100 silly audit   'estree-util-is-identifier-name': [ '3.0.0' ],
+100 silly audit   extend: [ '3.0.2' ],
+100 silly audit   'fraction.js': [ '5.3.4' ],
+100 silly audit   'hast-util-to-jsx-runtime': [ '2.3.6' ],
+100 silly audit   'hast-util-whitespace': [ '3.0.0' ],
+100 silly audit   'html-url-attributes': [ '3.0.1' ],
+100 silly audit   'inline-style-parser': [ '0.2.7' ],
+100 silly audit   'is-alphabetical': [ '2.0.1' ],
+100 silly audit   'is-alphanumerical': [ '2.0.1' ],
+100 silly audit   'is-decimal': [ '2.0.1' ],
+100 silly audit   'is-hexadecimal': [ '2.0.1' ],
+100 silly audit   'is-plain-obj': [ '4.1.0' ],
+100 silly audit   'longest-streak': [ '3.1.0' ],
+100 silly audit   'lucide-react': [ '1.14.0' ],
+100 silly audit   'markdown-table': [ '3.0.4' ],
+100 silly audit   'mdast-util-find-and-replace': [ '3.0.2' ],
+100 silly audit   'mdast-util-from-markdown': [ '2.0.3' ],
+100 silly audit   'mdast-util-gfm': [ '3.1.0' ],
+100 silly audit   'mdast-util-gfm-autolink-literal': [ '2.0.1' ],
+100 silly audit   'mdast-util-gfm-footnote': [ '2.1.0' ],
+100 silly audit   'mdast-util-gfm-strikethrough': [ '2.0.0' ],
+100 silly audit   'mdast-util-gfm-table': [ '2.0.0' ],
+100 silly audit   'mdast-util-gfm-task-list-item': [ '2.0.0' ],
+100 silly audit   'mdast-util-mdx-expression': [ '2.0.1' ],
+100 silly audit   'mdast-util-mdx-jsx': [ '3.2.0' ],
+100 silly audit   'mdast-util-mdxjs-esm': [ '2.0.1' ],
+100 silly audit   'mdast-util-phrasing': [ '4.1.0' ],
+100 silly audit   'mdast-util-to-hast': [ '13.2.1' ],
+100 silly audit   'mdast-util-to-markdown': [ '2.1.2' ],
+100 silly audit   'mdast-util-to-string': [ '4.0.0' ],
+100 silly audit   micromark: [ '4.0.2' ],
+100 silly audit   'micromark-core-commonmark': [ '2.0.3' ],
+100 silly audit   'micromark-extension-gfm': [ '3.0.0' ],
+100 silly audit   'micromark-extension-gfm-autolink-literal': [ '2.1.0' ],
+100 silly audit   'micromark-extension-gfm-footnote': [ '2.1.0' ],
+100 silly audit   'micromark-extension-gfm-strikethrough': [ '2.1.0' ],
+100 silly audit   'micromark-extension-gfm-table': [ '2.1.1' ],
+100 silly audit   'micromark-extension-gfm-tagfilter': [ '2.0.0' ],
+100 silly audit   'micromark-extension-gfm-task-list-item': [ '2.1.0' ],
+100 silly audit   'micromark-factory-destination': [ '2.0.1' ],
+100 silly audit   'micromark-factory-label': [ '2.0.1' ],
+100 silly audit   'micromark-factory-space': [ '2.0.1' ],
+100 silly audit   'micromark-factory-title': [ '2.0.1' ],
+100 silly audit   'micromark-factory-whitespace': [ '2.0.1' ],
+100 silly audit   'micromark-util-character': [ '2.1.1' ],
+100 silly audit   'micromark-util-chunked': [ '2.0.1' ],
+100 silly audit   'micromark-util-classify-character': [ '2.0.1' ],
+100 silly audit   'micromark-util-combine-extensions': [ '2.0.1' ],
+100 silly audit   'micromark-util-decode-numeric-character-reference': [ '2.0.2' ],
+100 silly audit   'micromark-util-decode-string': [ '2.0.1' ],
+100 silly audit   'micromark-util-encode': [ '2.0.1' ],
+100 silly audit   'micromark-util-html-tag-name': [ '2.0.1' ],
+100 silly audit   'micromark-util-normalize-identifier': [ '2.0.1' ],
+100 silly audit   'micromark-util-resolve-all': [ '2.0.1' ],
+100 silly audit   'micromark-util-sanitize-uri': [ '2.0.1' ],
+100 silly audit   'micromark-util-subtokenize': [ '2.1.0' ],
+100 silly audit   'micromark-util-symbol': [ '2.0.1' ],
+100 silly audit   'micromark-util-types': [ '2.0.2' ],
+100 silly audit   ms: [ '2.1.3' ],
+100 silly audit   nanoid: [ '3.3.12' ],
+100 silly audit   next: [ '16.2.4' ],
+100 silly audit   postcss: [ '8.4.31', '8.5.14' ],
+100 silly audit   'node-releases': [ '2.0.38' ],
+100 silly audit   'parse-entities': [ '4.0.2' ],
+100 silly audit   picocolors: [ '1.1.1' ],
+100 silly audit   'postcss-selector-parser': [ '6.0.10' ],
+100 silly audit   'postcss-value-parser': [ '4.2.0' ],
+100 silly audit   'property-information': [ '7.1.0' ],
+100 silly audit   react: [ '19.2.5' ],
+100 silly audit   'react-dom': [ '19.2.5' ],
+100 silly audit   'react-markdown': [ '10.1.0' ],
+100 silly audit   'remark-gfm': [ '4.0.1' ],
+100 silly audit   'remark-parse': [ '11.0.0' ],
+100 silly audit   'remark-rehype': [ '11.1.2' ],
+100 silly audit   'remark-stringify': [ '11.0.0' ],
+100 silly audit   scheduler: [ '0.27.0' ],
+100 silly audit   semver: [ '7.7.4' ],
+100 silly audit   sharp: [ '0.34.5' ],
+100 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+100 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+100 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+100 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+100 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+100 silly audit   'source-map-js': [ '1.2.1' ],
+100 silly audit   'space-separated-tokens': [ '2.0.2' ],
+100 silly audit   'stringify-entities': [ '4.0.4' ],
+100 silly audit   'style-to-js': [ '1.1.21' ],
+100 silly audit   'style-to-object': [ '1.0.14' ],
+100 silly audit   'styled-jsx': [ '5.1.6' ],
+100 silly audit   tailwindcss: [ '4.2.4' ],
+100 silly audit   'trim-lines': [ '3.0.1' ],
+100 silly audit   trough: [ '2.2.0' ],
+100 silly audit   tslib: [ '2.8.1' ],
+100 silly audit   typescript: [ '6.0.3' ],
+100 silly audit   'undici-types': [ '7.19.2' ],
+100 silly audit   unified: [ '11.0.5' ],
+100 silly audit   'unist-util-is': [ '6.0.1' ],
+100 silly audit   'unist-util-position': [ '5.0.0' ],
+100 silly audit   'unist-util-stringify-position': [ '4.0.0' ],
+100 silly audit   'unist-util-visit': [ '5.1.0' ],
+100 silly audit   'unist-util-visit-parents': [ '6.0.2' ],
+100 silly audit   'update-browserslist-db': [ '1.2.3' ],
+100 silly audit   'util-deprecate': [ '1.0.2' ],
+100 silly audit   vfile: [ '6.0.3' ],
+100 silly audit   'vfile-message': [ '4.0.3' ],
+100 silly audit   zwitch: [ '2.0.4' ],
+100 silly audit   '@supabase/ssr': [ '0.10.2' ],
+100 silly audit   '@supabase/supabase-js': [ '2.105.3' ],
+100 silly audit   cookie: [ '1.1.1' ],
+100 silly audit   '@supabase/auth-js': [ '2.105.3' ],
+100 silly audit   '@supabase/functions-js': [ '2.105.3' ],
+100 silly audit   '@supabase/postgrest-js': [ '2.105.3' ],
+100 silly audit   '@supabase/realtime-js': [ '2.105.3' ],
+100 silly audit   '@supabase/storage-js': [ '2.105.3' ],
+100 silly audit   '@supabase/phoenix': [ '0.4.1' ],
+100 silly audit   '@types/ws': [ '8.18.1' ],
+100 silly audit   ws: [ '8.20.0' ],
+100 silly audit   'iceberg-js': [ '0.8.1' ]
+100 silly audit }
+101 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc
+102 silly reify mark deleted [
+102 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc'
+102 silly reify ]
+103 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc
+104 silly reify mark deleted [
+104 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc'
+104 silly reify ]
+105 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl
+106 silly reify mark deleted [
+106 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl'
+106 silly reify ]
+107 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu
+108 silly reify mark deleted [
+108 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu'
+108 silly reify ]
+109 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl
+110 silly reify mark deleted [
+110 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl'
+110 silly reify ]
+111 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu
+112 silly reify mark deleted [
+112 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu'
+112 silly reify ]
+113 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64
+114 silly reify mark deleted [
+114 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64'
+114 silly reify ]
+115 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-x64
+116 silly reify mark deleted [
+116 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-x64'
+116 silly reify ]
+117 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-ia32
+118 silly reify mark deleted [
+118 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-ia32'
+118 silly reify ]
+119 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-arm64
+120 silly reify mark deleted [
+120 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-arm64'
+120 silly reify ]
+121 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-wasm32
+122 silly reify mark deleted [
+122 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-wasm32'
+122 silly reify ]
+123 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@emnapi/runtime
+124 silly reify mark deleted [
+124 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@emnapi/runtime'
+124 silly reify ]
+125 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-x64
+126 silly reify mark deleted [
+126 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-x64'
+126 silly reify ]
+127 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-arm64
+128 silly reify mark deleted [
+128 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-arm64'
+128 silly reify ]
+129 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-x64
+130 silly reify mark deleted [
+130 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-x64'
+130 silly reify ]
+131 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-s390x
+132 silly reify mark deleted [
+132 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-s390x'
+132 silly reify ]
+133 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-riscv64
+134 silly reify mark deleted [
+134 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-riscv64'
+134 silly reify ]
+135 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-ppc64
+136 silly reify mark deleted [
+136 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-ppc64'
+136 silly reify ]
+137 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm64
+138 silly reify mark deleted [
+138 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm64'
+138 silly reify ]
+139 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm
+140 silly reify mark deleted [
+140 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm'
+140 silly reify ]
+141 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-x64
+142 silly reify mark deleted [
+142 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-x64'
+142 silly reify ]
+143 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-arm64
+144 silly reify mark deleted [
+144 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-arm64'
+144 silly reify ]
+145 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-x64
+146 silly reify mark deleted [
+146 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-x64'
+146 silly reify ]
+147 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-s390x
+148 silly reify mark deleted [
+148 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-s390x'
+148 silly reify ]
+149 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-riscv64
+150 silly reify mark deleted [
+150 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-riscv64'
+150 silly reify ]
+151 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-ppc64
+152 silly reify mark deleted [
+152 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-ppc64'
+152 silly reify ]
+153 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm64
+154 silly reify mark deleted [
+154 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm64'
+154 silly reify ]
+155 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm
+156 silly reify mark deleted [
+156 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm'
+156 silly reify ]
+157 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-darwin-arm64
+158 silly reify mark deleted [
+158 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-darwin-arm64'
+158 silly reify ]
+159 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-darwin-arm64
+160 silly reify mark deleted [
+160 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-darwin-arm64'
+160 silly reify ]
+161 silly packumentCache corgi:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+162 silly tarball no local data for ws@https://registry.npmjs.org/ws/-/ws-8.20.0.tgz. Extracting by manifest.
+163 silly tarball no local data for iceberg-js@https://registry.npmjs.org/iceberg-js/-/iceberg-js-0.8.1.tgz. Extracting by manifest.
+164 silly tarball no local data for @types/ws@https://registry.npmjs.org/@types/ws/-/ws-8.18.1.tgz. Extracting by manifest.
+165 silly tarball no local data for @supabase/phoenix@https://registry.npmjs.org/@supabase/phoenix/-/phoenix-0.4.1.tgz. Extracting by manifest.
+166 silly tarball no local data for @supabase/realtime-js@https://registry.npmjs.org/@supabase/realtime-js/-/realtime-js-2.105.3.tgz. Extracting by manifest.
+167 silly tarball no local data for @supabase/postgrest-js@https://registry.npmjs.org/@supabase/postgrest-js/-/postgrest-js-2.105.3.tgz. Extracting by manifest.
+168 silly tarball no local data for @supabase/storage-js@https://registry.npmjs.org/@supabase/storage-js/-/storage-js-2.105.3.tgz. Extracting by manifest.
+169 silly tarball no local data for @supabase/functions-js@https://registry.npmjs.org/@supabase/functions-js/-/functions-js-2.105.3.tgz. Extracting by manifest.
+170 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz. Extracting by manifest.
+171 silly tarball no local data for @supabase/auth-js@https://registry.npmjs.org/@supabase/auth-js/-/auth-js-2.105.3.tgz. Extracting by manifest.
+172 silly tarball no local data for @supabase/supabase-js@https://registry.npmjs.org/@supabase/supabase-js/-/supabase-js-2.105.3.tgz. Extracting by manifest.
+173 silly tarball no local data for @supabase/ssr@https://registry.npmjs.org/@supabase/ssr/-/ssr-0.10.2.tgz. Extracting by manifest.
+174 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 317ms
+175 silly audit report {
+175 silly audit report   postcss: [
+175 silly audit report     {
+175 silly audit report       id: 1117015,
+175 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+175 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+175 silly audit report       severity: 'moderate',
+175 silly audit report       vulnerable_versions: '<8.5.10',
+175 silly audit report       cwe: [Array],
+175 silly audit report       cvss: [Object]
+175 silly audit report     }
+175 silly audit report   ]
+175 silly audit report }
+176 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+177 http fetch GET 200 https://registry.npmjs.org/@types/ws/-/ws-8.18.1.tgz 397ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/iceberg-js/-/iceberg-js-0.8.1.tgz 434ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/postcss 185ms (cache revalidated)
+180 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:343873 disposed:false
+181 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+182 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz 476ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.20.0.tgz 508ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 519ms (cache miss)
+185 silly packumentCache corgi:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+186 http fetch GET 200 https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz 153ms (cache hit)
+187 http fetch GET 200 https://registry.npmjs.org/next 547ms (cache revalidated)
+188 silly packumentCache corgi:https://registry.npmjs.org/next set size:24850257 disposed:false
+189 http fetch GET 200 https://registry.npmjs.org/@supabase/phoenix/-/phoenix-0.4.1.tgz 4017ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/@supabase/supabase-js/-/supabase-js-2.105.3.tgz 4112ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/@supabase/postgrest-js/-/postgrest-js-2.105.3.tgz 4120ms (cache miss)
+192 http fetch GET 200 https://registry.npmjs.org/@supabase/storage-js/-/storage-js-2.105.3.tgz 4149ms (cache miss)
+193 http fetch GET 200 https://registry.npmjs.org/@supabase/functions-js/-/functions-js-2.105.3.tgz 4152ms (cache miss)
+194 http fetch GET 200 https://registry.npmjs.org/@supabase/ssr/-/ssr-0.10.2.tgz 4261ms (cache miss)
+195 http fetch GET 200 https://registry.npmjs.org/@supabase/realtime-js/-/realtime-js-2.105.3.tgz 4273ms (cache miss)
+196 http fetch GET 200 https://registry.npmjs.org/@supabase/auth-js/-/auth-js-2.105.3.tgz 4375ms (cache miss)
+197 silly ADD node_modules/iceberg-js
+198 silly ADD node_modules/ws
+199 silly ADD node_modules/@types/ws
+200 silly ADD node_modules/@supabase/phoenix
+201 silly ADD node_modules/@supabase/storage-js
+202 silly ADD node_modules/@supabase/realtime-js
+203 silly ADD node_modules/@supabase/postgrest-js
+204 silly ADD node_modules/@supabase/functions-js
+205 silly ADD node_modules/@supabase/auth-js
+206 silly ADD node_modules/cookie
+207 silly ADD node_modules/@supabase/supabase-js
+208 silly ADD node_modules/@supabase/ssr
+209 silly ADD
+210 silly ADD
+211 silly ADD
+212 silly ADD
+213 silly ADD
+214 silly ADD
+215 silly ADD
+216 silly ADD
+217 silly ADD
+218 silly ADD
+219 silly ADD
+220 silly ADD
+221 silly ADD
+222 silly ADD
+223 silly ADD
+224 silly ADD
+225 silly ADD
+226 silly ADD
+227 silly ADD
+228 silly ADD
+229 silly ADD
+230 silly ADD
+231 silly ADD
+232 silly ADD
+233 silly ADD
+234 silly ADD
+235 silly ADD
+236 silly ADD
+237 silly ADD
+238 silly ADD
+239 verbose cwd /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web
+240 verbose os Darwin 22.6.0
+241 verbose node v20.19.4
+242 verbose npm  v10.8.2
+243 verbose exit 0
+244 info ok

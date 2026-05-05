@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/Cellar/node@20/20.19.4/bin/node /usr/local/opt/node@20/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:/usr/local/Cellar/node@20/20.19.4/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npmrc
+5 silly config load:file:/Users/NUMTEMA/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T12_10_36_616Z-
+10 verbose logfile /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T12_10_36_616Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web
+13 verbose os Darwin 22.6.0
+14 verbose node v20.19.4
+15 verbose npm  v10.8.2
+16 verbose exit 1
+17 verbose code 1

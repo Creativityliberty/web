@@ -1,0 +1,890 @@
+0 verbose cli /Users/NUMTEMA/.nvm/versions/node/v20.19.4/bin/node /Users/NUMTEMA/.nvm/versions/node/v20.19.4/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:/Users/NUMTEMA/.nvm/versions/node/v20.19.4/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npmrc
+5 silly config load:file:/Users/NUMTEMA/.npmrc
+6 silly config load:file:/Users/NUMTEMA/.nvm/versions/node/v20.19.4/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T10_35_16_978Z-
+10 verbose logfile /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/.npm-cache/_logs/2026-05-05T10_35_16_978Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @tailwindcss/typography@latest
+15 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2ftypography cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2ftypography 42ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2ftypography set size:482359 disposed:false
+18 silly fetch manifest tailwindcss@latest
+19 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/tailwindcss 102ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:10447962 disposed:false
+22 silly fetch manifest clsx@latest
+23 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/clsx 36ms (cache hit)
+25 silly packumentCache full:https://registry.npmjs.org/clsx set size:42506 disposed:false
+26 silly fetch manifest lucide-react@latest
+27 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/lucide-react 27ms (cache hit)
+29 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:2259184 disposed:false
+30 silly fetch manifest react@latest
+31 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/react 53ms (cache hit)
+33 silly packumentCache full:https://registry.npmjs.org/react set size:6637568 disposed:false
+34 silly fetch manifest next@latest
+35 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/next 332ms (cache hit)
+37 silly packumentCache full:https://registry.npmjs.org/next set size:30276187 disposed:false
+38 silly fetch manifest @opentelemetry/api@^1.1.0
+39 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 13ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:272967 disposed:false
+42 silly fetch manifest @playwright/test@^1.51.1
+43 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 101ms (cache hit)
+45 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:9076775 disposed:false
+46 silly fetch manifest babel-plugin-react-compiler@*
+47 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 107ms (cache hit)
+49 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:1350367 disposed:false
+50 silly fetch manifest react-dom@latest
+51 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/react-dom 118ms (cache hit)
+53 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8846320 disposed:false
+54 silly fetch manifest sass@^1.3.0
+55 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/sass 13ms (cache hit)
+57 silly packumentCache full:https://registry.npmjs.org/sass set size:726244 disposed:false
+58 silly fetch manifest react-markdown@latest
+59 silly packumentCache full:https://registry.npmjs.org/react-markdown cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/react-markdown 7ms (cache hit)
+61 silly packumentCache full:https://registry.npmjs.org/react-markdown set size:448316 disposed:false
+62 silly fetch manifest @types/react@latest
+63 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@types%2freact 22ms (cache hit)
+65 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2588964 disposed:false
+66 silly fetch manifest remark-gfm@latest
+67 silly packumentCache full:https://registry.npmjs.org/remark-gfm cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/remark-gfm 13ms (cache hit)
+69 silly packumentCache full:https://registry.npmjs.org/remark-gfm set size:38012 disposed:false
+70 silly fetch manifest @types/node@latest
+71 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 103ms (cache hit)
+73 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10972342 disposed:false
+74 silly fetch manifest @types/react-dom@latest
+75 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 31ms (cache hit)
+77 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:429026 disposed:false
+78 silly fetch manifest autoprefixer@latest
+79 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+80 http fetch GET 200 https://registry.npmjs.org/autoprefixer 42ms (cache hit)
+81 silly packumentCache full:https://registry.npmjs.org/autoprefixer set size:1319426 disposed:false
+82 silly fetch manifest postcss@latest
+83 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+84 http fetch GET 200 https://registry.npmjs.org/postcss 16ms (cache hit)
+85 silly packumentCache full:https://registry.npmjs.org/postcss set size:720302 disposed:false
+86 silly fetch manifest typescript@latest
+87 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/typescript 141ms (cache hit)
+89 silly packumentCache full:https://registry.npmjs.org/typescript set size:15409943 disposed:false
+90 silly placeDep ROOT @tailwindcss/typography@0.5.19 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+91 silly placeDep ROOT @types/node@25.6.0 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+92 silly placeDep ROOT @types/react@19.2.14 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+93 silly placeDep ROOT @types/react-dom@19.2.3 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+94 silly placeDep ROOT autoprefixer@10.5.0 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+95 silly placeDep ROOT clsx@2.1.1 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+96 silly placeDep ROOT lucide-react@1.14.0 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+97 silly placeDep ROOT next@16.2.4 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+98 silly placeDep ROOT postcss@8.5.14 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+99 silly placeDep ROOT react@19.2.5 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+100 silly placeDep ROOT react-dom@19.2.5 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+101 silly placeDep ROOT react-markdown@10.1.0 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+102 silly placeDep ROOT remark-gfm@4.0.1 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+103 silly placeDep ROOT tailwindcss@4.2.4 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+104 silly placeDep ROOT typescript@6.0.3 REPLACE for: durableflew-console-web@3.5.5-memory-importers want: latest
+105 silly fetch manifest @next/swc-darwin-arm64@16.2.4
+106 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+107 silly fetch manifest @next/swc-linux-x64-gnu@16.2.4
+108 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+109 silly fetch manifest @next/swc-linux-x64-musl@16.2.4
+110 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+111 silly fetch manifest @next/swc-win32-x64-msvc@16.2.4
+112 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc cache-miss
+113 silly fetch manifest @next/swc-linux-arm64-gnu@16.2.4
+114 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+115 silly fetch manifest @next/swc-linux-arm64-musl@16.2.4
+116 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+117 silly fetch manifest @next/swc-win32-arm64-msvc@16.2.4
+118 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 84ms (cache hit)
+120 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:5220596 disposed:false
+121 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 163ms (cache hit)
+122 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:5269369 disposed:false
+123 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 231ms (cache hit)
+124 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc set size:5241494 disposed:false
+125 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 336ms (cache hit)
+126 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:5025471 disposed:false
+127 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 514ms (cache hit)
+128 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:5072401 disposed:false
+129 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 955ms (cache hit)
+130 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:5090135 disposed:false
+131 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 1098ms (cache hit)
+132 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:5054536 disposed:false
+133 silly placeDep ROOT @next/swc-darwin-arm64@16.2.4 OK for: next@16.2.4 want: 16.2.4
+134 silly placeDep ROOT @next/swc-linux-arm64-gnu@16.2.4 OK for: next@16.2.4 want: 16.2.4
+135 silly placeDep ROOT @next/swc-linux-arm64-musl@16.2.4 OK for: next@16.2.4 want: 16.2.4
+136 silly placeDep ROOT @next/swc-linux-x64-gnu@16.2.4 OK for: next@16.2.4 want: 16.2.4
+137 silly placeDep ROOT @next/swc-linux-x64-musl@16.2.4 OK for: next@16.2.4 want: 16.2.4
+138 silly placeDep ROOT @next/swc-win32-arm64-msvc@16.2.4 OK for: next@16.2.4 want: 16.2.4
+139 silly placeDep ROOT @next/swc-win32-x64-msvc@16.2.4 OK for: next@16.2.4 want: 16.2.4
+140 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+141 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+142 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-arm64 17ms (cache hit)
+143 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:76460 disposed:false
+144 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+145 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+146 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 11ms (cache hit)
+147 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:60863 disposed:false
+148 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+149 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+150 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 58ms (cache hit)
+151 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:67087 disposed:false
+152 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+153 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+154 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 12ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:64016 disposed:false
+156 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+157 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 cache-miss
+158 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 13ms (cache hit)
+159 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 set size:51223 disposed:false
+160 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+161 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 cache-miss
+162 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 7ms (cache hit)
+163 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 set size:37238 disposed:false
+164 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+165 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x cache-miss
+166 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x 8ms (cache hit)
+167 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x set size:60203 disposed:false
+168 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+169 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+170 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 133ms (cache hit)
+171 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:65113 disposed:false
+172 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+173 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+174 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 10ms (cache hit)
+175 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:62945 disposed:false
+176 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+177 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+178 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 8ms (cache hit)
+179 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:62225 disposed:false
+180 silly fetch manifest @img/sharp-linux-arm@0.34.5
+181 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+182 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm 28ms (cache hit)
+183 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:75025 disposed:false
+184 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+185 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+186 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm64 46ms (cache hit)
+187 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:75657 disposed:false
+188 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+189 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 cache-miss
+190 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-ppc64 14ms (cache hit)
+191 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 set size:40341 disposed:false
+192 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+193 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 cache-miss
+194 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-riscv64 21ms (cache hit)
+195 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 set size:17504 disposed:false
+196 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+197 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x cache-miss
+198 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-s390x 9ms (cache hit)
+199 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x set size:73603 disposed:false
+200 silly fetch manifest @img/sharp-linux-x64@0.34.5
+201 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+202 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-x64 7ms (cache hit)
+203 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:74659 disposed:false
+204 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+205 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+206 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 7ms (cache hit)
+207 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:76866 disposed:false
+208 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+209 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+210 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 5ms (cache hit)
+211 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:75867 disposed:false
+212 silly fetch manifest @img/sharp-wasm32@0.34.5
+213 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+214 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-wasm32 15ms (cache hit)
+215 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:69437 disposed:false
+216 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+217 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 cache-miss
+218 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-arm64 32ms (cache hit)
+219 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 set size:32122 disposed:false
+220 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+221 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 cache-miss
+222 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-ia32 29ms (cache hit)
+223 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 set size:73172 disposed:false
+224 silly fetch manifest @img/sharp-win32-x64@0.34.5
+225 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 cache-miss
+226 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-x64 9ms (cache hit)
+227 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 set size:72477 disposed:false
+228 silly placeDep node_modules/sharp @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+229 silly placeDep node_modules/sharp @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+230 silly placeDep node_modules/sharp @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+231 silly placeDep node_modules/sharp @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+232 silly placeDep node_modules/sharp @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+233 silly placeDep node_modules/sharp @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+234 silly placeDep node_modules/sharp @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+235 silly placeDep node_modules/sharp @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+236 silly placeDep node_modules/sharp @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+237 silly placeDep node_modules/sharp @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+238 silly placeDep node_modules/sharp @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+239 silly placeDep node_modules/sharp @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+240 silly placeDep node_modules/sharp @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+241 silly placeDep node_modules/sharp @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+242 silly placeDep node_modules/sharp @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+243 silly placeDep node_modules/sharp @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+244 silly placeDep node_modules/sharp @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+245 silly placeDep node_modules/sharp @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+246 silly placeDep node_modules/sharp @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+247 silly placeDep node_modules/sharp @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+248 silly placeDep node_modules/sharp @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+249 silly placeDep node_modules/sharp @img/sharp-win32-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+250 silly reify mark retired [
+250 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-darwin-arm64'
+250 silly reify ]
+251 silly reify mark retired [
+251 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-arm64'
+251 silly reify ]
+252 silly reify mark retired [
+252 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-riscv64'
+252 silly reify ]
+253 silly reify mark retired [
+253 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-darwin-arm64'
+253 silly reify ]
+254 silly reify mark retired [
+254 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-s390x'
+254 silly reify ]
+255 silly reify mark retired [
+255 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-arm'
+255 silly reify ]
+256 silly reify mark retired [
+256 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-ppc64'
+256 silly reify ]
+257 silly reify mark retired [
+257 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-arm'
+257 silly reify ]
+258 silly reify mark retired [
+258 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-arm64'
+258 silly reify ]
+259 silly reify mark retired [
+259 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linuxmusl-x64'
+259 silly reify ]
+260 silly reify mark retired [
+260 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-ppc64'
+260 silly reify ]
+261 silly reify mark retired [
+261 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-riscv64'
+261 silly reify ]
+262 silly reify mark retired [
+262 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-s390x'
+262 silly reify ]
+263 silly reify mark retired [
+263 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-x64'
+263 silly reify ]
+264 silly reify mark retired [
+264 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linuxmusl-arm64'
+264 silly reify ]
+265 silly reify mark retired [
+265 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linuxmusl-x64'
+265 silly reify ]
+266 silly reify mark retired [
+266 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-arm64'
+266 silly reify ]
+267 silly reify mark retired [
+267 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-wasm32'
+267 silly reify ]
+268 silly reify mark retired [
+268 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-ia32'
+268 silly reify ]
+269 silly reify mark retired [
+269 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-x64'
+269 silly reify ]
+270 silly reify mark retired [
+270 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64'
+270 silly reify ]
+271 silly reify mark retired [
+271 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linuxmusl-arm64'
+271 silly reify ]
+272 silly reify mark retired [
+272 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-x64'
+272 silly reify ]
+273 silly reify mark retired [
+273 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu'
+273 silly reify ]
+274 silly reify mark retired [
+274 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl'
+274 silly reify ]
+275 silly reify mark retired [
+275 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu'
+275 silly reify ]
+276 silly reify mark retired [
+276 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc'
+276 silly reify ]
+277 silly reify mark retired [
+277 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc'
+277 silly reify ]
+278 silly reify mark retired [
+278 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl'
+278 silly reify ]
+279 silly reify mark retired [
+279 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/autoprefixer',
+279 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/autoprefixer'
+279 silly reify ]
+280 silly reify mark retired [
+280 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/baseline-browser-mapping',
+280 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/baseline-browser-mapping'
+280 silly reify ]
+281 silly reify mark retired [
+281 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/browserslist',
+281 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/browserslist'
+281 silly reify ]
+282 silly reify mark retired [
+282 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/clsx'
+282 silly reify ]
+283 silly reify mark retired [
+283 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/cssesc',
+283 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/cssesc'
+283 silly reify ]
+284 silly reify mark retired [
+284 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/lucide-react'
+284 silly reify ]
+285 silly reify mark retired [
+285 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/next',
+285 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/next'
+285 silly reify ]
+286 silly reify mark retired [
+286 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/nanoid',
+286 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/nanoid'
+286 silly reify ]
+287 silly reify mark retired [
+287 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/postcss'
+287 silly reify ]
+288 silly reify mark retired [
+288 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react'
+288 silly reify ]
+289 silly reify mark retired [
+289 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react-dom'
+289 silly reify ]
+290 silly reify mark retired [
+290 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react-markdown'
+290 silly reify ]
+291 silly reify mark retired [
+291 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/remark-gfm'
+291 silly reify ]
+292 silly reify mark retired [
+292 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/semver',
+292 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/semver'
+292 silly reify ]
+293 silly reify mark retired [
+293 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/tailwindcss'
+293 silly reify ]
+294 silly reify mark retired [
+294 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/typescript',
+294 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/tsc',
+294 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/tsserver'
+294 silly reify ]
+295 silly reify mark retired [
+295 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/update-browserslist-db',
+295 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/update-browserslist-db'
+295 silly reify ]
+296 silly reify mark retired [
+296 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@tailwindcss/typography'
+296 silly reify ]
+297 silly reify mark retired [
+297 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/react-dom'
+297 silly reify ]
+298 silly reify mark retired [
+298 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/node'
+298 silly reify ]
+299 silly reify mark retired [
+299 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/react'
+299 silly reify ]
+300 silly reify moves {
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-darwin-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-darwin-arm64-Sq4zxzEO',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-arm64-iMiVttoz',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-riscv64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-riscv64-yGFYTzxy',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-darwin-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-darwin-arm64-8oxqF0kC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-s390x': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-s390x-iPg0wiYC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-arm': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-arm-pFgDHCyX',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-ppc64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-ppc64-4jRLCVwC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-arm': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-arm-aK1HARwX',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-arm64-aXU7OAeH',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linuxmusl-x64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linuxmusl-x64-yZ1g1CgG',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-ppc64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-ppc64-jvNlFF41',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-riscv64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-riscv64-Hz1Yp9D0',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-s390x': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-s390x-oiX6gUo4',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linux-x64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linux-x64-6XKQJ7m2',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linuxmusl-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linuxmusl-arm64-iAUxp2ul',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-linuxmusl-x64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-linuxmusl-x64-ggUo6BOC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-win32-arm64-nEAVkSTS',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-wasm32': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-wasm32-AyRIAqmU',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-ia32': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-win32-ia32-4UaomvuC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-win32-x64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-win32-x64-K0LVROiS',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-darwin-arm64-RgnAx0yq',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linuxmusl-arm64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linuxmusl-arm64-bIEMmyfC',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/sharp-libvips-linux-x64': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@img/.sharp-libvips-linux-x64-twx2Yptu',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-linux-arm64-gnu-XC73voY0',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-linux-arm64-musl-pkbL6fsV',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-linux-x64-gnu-MuBE5Jgv',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-win32-arm64-msvc-HUbcFLC7',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-win32-x64-msvc-LQ6oLW6m',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/.swc-linux-x64-musl-8LcH9V1o',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/autoprefixer': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.autoprefixer-QWpovrlq',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/autoprefixer': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.autoprefixer-RQQtDL3W',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/baseline-browser-mapping': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.baseline-browser-mapping-3g8DpAQL',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/baseline-browser-mapping': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.baseline-browser-mapping-vuxNpiNN',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/browserslist': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.browserslist-pjR5MSaI',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/browserslist': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.browserslist-sjBN63he',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/clsx': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.clsx-9jLN3S64',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/cssesc': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.cssesc-A1Ao2Rc3',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/cssesc': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.cssesc-ts8Rj7un',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/lucide-react': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.lucide-react-5W06iP2y',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/next': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.next-hi5bJCvu',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/next': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.next-UfQgcZDA',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/nanoid': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.nanoid-VLCY703g',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/nanoid': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.nanoid-2Z5YcYif',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/postcss': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.postcss-B1ZinENq',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.react-bRKzNKck',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react-dom': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.react-dom-MPp4g0im',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/react-markdown': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.react-markdown-boVSoLQ8',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/remark-gfm': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.remark-gfm-JZPLbbKm',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/semver': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.semver-VQpZiZcY',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/semver': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.semver-Nx4pLmFc',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/tailwindcss': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.tailwindcss-Wp1DUFJU',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/typescript': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.typescript-WhJFnsmp',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/tsc': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.tsc-NbmwHbLL',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/tsserver': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.tsserver-yuNM4bPy',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/update-browserslist-db': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.update-browserslist-db-CbDAYpPh',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/update-browserslist-db': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/.bin/.update-browserslist-db-ytJbCw8e',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@tailwindcss/typography': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@tailwindcss/.typography-Qv7rbhAx',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/react-dom': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/.react-dom-SVDjGKDB',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/node': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/.node-aXuqWgLs',
+300 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/react': '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@types/.react-sz9qFexU'
+300 silly reify }
+301 silly audit bulk request {
+301 silly audit   bail: [ '2.0.2' ],
+301 silly audit   browserslist: [ '4.28.2' ],
+301 silly audit   'caniuse-lite': [ '1.0.30001791' ],
+301 silly audit   'baseline-browser-mapping': [ '2.10.27' ],
+301 silly audit   ccount: [ '2.0.1' ],
+301 silly audit   'character-entities': [ '2.0.2' ],
+301 silly audit   'character-entities-html4': [ '2.1.0' ],
+301 silly audit   'character-entities-legacy': [ '3.0.0' ],
+301 silly audit   'client-only': [ '0.0.1' ],
+301 silly audit   'comma-separated-tokens': [ '2.0.3' ],
+301 silly audit   cssesc: [ '3.0.0' ],
+301 silly audit   debug: [ '4.4.3' ],
+301 silly audit   csstype: [ '3.2.3' ],
+301 silly audit   'decode-named-character-reference': [ '1.3.0' ],
+301 silly audit   dequal: [ '2.0.3' ],
+301 silly audit   'detect-libc': [ '2.1.2' ],
+301 silly audit   devlop: [ '1.1.0' ],
+301 silly audit   'electron-to-chromium': [ '1.5.349' ],
+301 silly audit   escalade: [ '3.2.0' ],
+301 silly audit   'escape-string-regexp': [ '5.0.0' ],
+301 silly audit   'estree-util-is-identifier-name': [ '3.0.0' ],
+301 silly audit   extend: [ '3.0.2' ],
+301 silly audit   'fraction.js': [ '5.3.4' ],
+301 silly audit   'hast-util-whitespace': [ '3.0.0' ],
+301 silly audit   'hast-util-to-jsx-runtime': [ '2.3.6' ],
+301 silly audit   'html-url-attributes': [ '3.0.1' ],
+301 silly audit   'inline-style-parser': [ '0.2.7' ],
+301 silly audit   'is-alphanumerical': [ '2.0.1' ],
+301 silly audit   'is-alphabetical': [ '2.0.1' ],
+301 silly audit   'is-decimal': [ '2.0.1' ],
+301 silly audit   'is-plain-obj': [ '4.1.0' ],
+301 silly audit   'is-hexadecimal': [ '2.0.1' ],
+301 silly audit   'markdown-table': [ '3.0.4' ],
+301 silly audit   'longest-streak': [ '3.1.0' ],
+301 silly audit   'mdast-util-find-and-replace': [ '3.0.2' ],
+301 silly audit   'mdast-util-gfm': [ '3.1.0' ],
+301 silly audit   'mdast-util-from-markdown': [ '2.0.3' ],
+301 silly audit   'mdast-util-gfm-autolink-literal': [ '2.0.1' ],
+301 silly audit   'mdast-util-gfm-footnote': [ '2.1.0' ],
+301 silly audit   'mdast-util-gfm-strikethrough': [ '2.0.0' ],
+301 silly audit   'mdast-util-gfm-table': [ '2.0.0' ],
+301 silly audit   'mdast-util-gfm-task-list-item': [ '2.0.0' ],
+301 silly audit   'mdast-util-mdx-expression': [ '2.0.1' ],
+301 silly audit   'mdast-util-mdxjs-esm': [ '2.0.1' ],
+301 silly audit   'mdast-util-phrasing': [ '4.1.0' ],
+301 silly audit   'mdast-util-mdx-jsx': [ '3.2.0' ],
+301 silly audit   'mdast-util-to-hast': [ '13.2.1' ],
+301 silly audit   'mdast-util-to-string': [ '4.0.0' ],
+301 silly audit   'micromark-core-commonmark': [ '2.0.3' ],
+301 silly audit   'micromark-extension-gfm': [ '3.0.0' ],
+301 silly audit   'micromark-extension-gfm-footnote': [ '2.1.0' ],
+301 silly audit   'micromark-extension-gfm-table': [ '2.1.1' ],
+301 silly audit   'micromark-extension-gfm-strikethrough': [ '2.1.0' ],
+301 silly audit   'micromark-extension-gfm-tagfilter': [ '2.0.0' ],
+301 silly audit   'mdast-util-to-markdown': [ '2.1.2' ],
+301 silly audit   'micromark-extension-gfm-task-list-item': [ '2.1.0' ],
+301 silly audit   'micromark-factory-label': [ '2.0.1' ],
+301 silly audit   'micromark-factory-destination': [ '2.0.1' ],
+301 silly audit   'micromark-factory-space': [ '2.0.1' ],
+301 silly audit   'micromark-factory-title': [ '2.0.1' ],
+301 silly audit   'micromark-factory-whitespace': [ '2.0.1' ],
+301 silly audit   'micromark-util-character': [ '2.1.1' ],
+301 silly audit   'micromark-util-chunked': [ '2.0.1' ],
+301 silly audit   'micromark-util-combine-extensions': [ '2.0.1' ],
+301 silly audit   'micromark-util-decode-numeric-character-reference': [ '2.0.2' ],
+301 silly audit   'micromark-util-encode': [ '2.0.1' ],
+301 silly audit   'micromark-util-decode-string': [ '2.0.1' ],
+301 silly audit   'micromark-util-html-tag-name': [ '2.0.1' ],
+301 silly audit   'micromark-util-normalize-identifier': [ '2.0.1' ],
+301 silly audit   'micromark-util-resolve-all': [ '2.0.1' ],
+301 silly audit   'micromark-util-classify-character': [ '2.0.1' ],
+301 silly audit   'micromark-util-sanitize-uri': [ '2.0.1' ],
+301 silly audit   'micromark-util-subtokenize': [ '2.1.0' ],
+301 silly audit   'micromark-util-symbol': [ '2.0.1' ],
+301 silly audit   'micromark-util-types': [ '2.0.2' ],
+301 silly audit   ms: [ '2.1.3' ],
+301 silly audit   micromark: [ '4.0.2' ],
+301 silly audit   'node-releases': [ '2.0.38' ],
+301 silly audit   'micromark-extension-gfm-autolink-literal': [ '2.1.0' ],
+301 silly audit   nanoid: [ '3.3.12' ],
+301 silly audit   postcss: [ '8.4.31', '8.5.14' ],
+301 silly audit   'postcss-value-parser': [ '4.2.0' ],
+301 silly audit   'property-information': [ '7.1.0' ],
+301 silly audit   picocolors: [ '1.1.1' ],
+301 silly audit   'parse-entities': [ '4.0.2' ],
+301 silly audit   '@types/unist': [ '2.0.11', '3.0.3' ],
+301 silly audit   'remark-rehype': [ '11.1.2' ],
+301 silly audit   'remark-parse': [ '11.0.0' ],
+301 silly audit   'remark-stringify': [ '11.0.0' ],
+301 silly audit   scheduler: [ '0.27.0' ],
+301 silly audit   'source-map-js': [ '1.2.1' ],
+301 silly audit   semver: [ '7.7.4' ],
+301 silly audit   'space-separated-tokens': [ '2.0.2' ],
+301 silly audit   sharp: [ '0.34.5' ],
+301 silly audit   'stringify-entities': [ '4.0.4' ],
+301 silly audit   'style-to-js': [ '1.1.21' ],
+301 silly audit   'style-to-object': [ '1.0.14' ],
+301 silly audit   'styled-jsx': [ '5.1.6' ],
+301 silly audit   'trim-lines': [ '3.0.1' ],
+301 silly audit   trough: [ '2.2.0' ],
+301 silly audit   tslib: [ '2.8.1' ],
+301 silly audit   'undici-types': [ '7.19.2' ],
+301 silly audit   unified: [ '11.0.5' ],
+301 silly audit   'unist-util-position': [ '5.0.0' ],
+301 silly audit   'unist-util-stringify-position': [ '4.0.0' ],
+301 silly audit   'unist-util-visit': [ '5.1.0' ],
+301 silly audit   'unist-util-visit-parents': [ '6.0.2' ],
+301 silly audit   'update-browserslist-db': [ '1.2.3' ],
+301 silly audit   'util-deprecate': [ '1.0.2' ],
+301 silly audit   'unist-util-is': [ '6.0.1' ],
+301 silly audit   vfile: [ '6.0.3' ],
+301 silly audit   zwitch: [ '2.0.4' ],
+301 silly audit   'vfile-message': [ '4.0.3' ],
+301 silly audit   'postcss-selector-parser': [ '6.0.10' ],
+301 silly audit   'character-reference-invalid': [ '2.0.1' ],
+301 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+301 silly audit   '@next/swc-darwin-x64': [ '16.2.4' ],
+301 silly audit   '@swc/helpers': [ '0.5.15' ],
+301 silly audit   '@types/debug': [ '4.1.13' ],
+301 silly audit   '@types/estree': [ '1.0.8' ],
+301 silly audit   '@types/estree-jsx': [ '1.0.5' ],
+301 silly audit   '@types/hast': [ '3.0.4' ],
+301 silly audit   '@types/mdast': [ '4.0.4' ],
+301 silly audit   '@types/ms': [ '2.1.0' ],
+301 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+301 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+301 silly audit   '@img/colour': [ '1.1.0' ],
+301 silly audit   '@next/env': [ '16.2.4' ],
+301 silly audit   '@tailwindcss/typography': [ '0.5.19' ],
+301 silly audit   '@types/node': [ '25.6.0' ],
+301 silly audit   '@types/react': [ '19.2.14' ],
+301 silly audit   '@types/react-dom': [ '19.2.3' ],
+301 silly audit   autoprefixer: [ '10.5.0' ],
+301 silly audit   clsx: [ '2.1.1' ],
+301 silly audit   'lucide-react': [ '1.14.0' ],
+301 silly audit   next: [ '16.2.4' ],
+301 silly audit   react: [ '19.2.5' ],
+301 silly audit   'react-dom': [ '19.2.5' ],
+301 silly audit   'react-markdown': [ '10.1.0' ],
+301 silly audit   'remark-gfm': [ '4.0.1' ],
+301 silly audit   tailwindcss: [ '4.2.4' ],
+301 silly audit   typescript: [ '6.0.3' ],
+301 silly audit   '@next/swc-darwin-arm64': [ '16.2.4' ],
+301 silly audit   '@next/swc-linux-arm64-gnu': [ '16.2.4' ],
+301 silly audit   '@next/swc-linux-arm64-musl': [ '16.2.4' ],
+301 silly audit   '@next/swc-linux-x64-gnu': [ '16.2.4' ],
+301 silly audit   '@next/swc-linux-x64-musl': [ '16.2.4' ],
+301 silly audit   '@next/swc-win32-arm64-msvc': [ '16.2.4' ],
+301 silly audit   '@next/swc-win32-x64-msvc': [ '16.2.4' ],
+301 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+301 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+301 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+301 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+301 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ]
+301 silly audit }
+302 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-x64
+303 silly reify mark deleted [
+303 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-x64'
+303 silly reify ]
+304 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-ia32
+305 silly reify mark deleted [
+305 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-ia32'
+305 silly reify ]
+306 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-arm64
+307 silly reify mark deleted [
+307 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-win32-arm64'
+307 silly reify ]
+308 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-wasm32
+309 silly reify mark deleted [
+309 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-wasm32'
+309 silly reify ]
+310 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@emnapi/runtime
+311 silly reify mark deleted [
+311 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@emnapi/runtime'
+311 silly reify ]
+312 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-x64
+313 silly reify mark deleted [
+313 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-x64'
+313 silly reify ]
+314 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-arm64
+315 silly reify mark deleted [
+315 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linuxmusl-arm64'
+315 silly reify ]
+316 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-x64
+317 silly reify mark deleted [
+317 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-x64'
+317 silly reify ]
+318 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-s390x
+319 silly reify mark deleted [
+319 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-s390x'
+319 silly reify ]
+320 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-riscv64
+321 silly reify mark deleted [
+321 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-riscv64'
+321 silly reify ]
+322 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-ppc64
+323 silly reify mark deleted [
+323 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-ppc64'
+323 silly reify ]
+324 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm64
+325 silly reify mark deleted [
+325 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm64'
+325 silly reify ]
+326 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm
+327 silly reify mark deleted [
+327 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-linux-arm'
+327 silly reify ]
+328 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-x64
+329 silly reify mark deleted [
+329 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-x64'
+329 silly reify ]
+330 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-arm64
+331 silly reify mark deleted [
+331 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linuxmusl-arm64'
+331 silly reify ]
+332 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-x64
+333 silly reify mark deleted [
+333 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-x64'
+333 silly reify ]
+334 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-s390x
+335 silly reify mark deleted [
+335 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-s390x'
+335 silly reify ]
+336 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-riscv64
+337 silly reify mark deleted [
+337 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-riscv64'
+337 silly reify ]
+338 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-ppc64
+339 silly reify mark deleted [
+339 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-ppc64'
+339 silly reify ]
+340 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm64
+341 silly reify mark deleted [
+341 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm64'
+341 silly reify ]
+342 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm
+343 silly reify mark deleted [
+343 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-linux-arm'
+343 silly reify ]
+344 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-darwin-arm64
+345 silly reify mark deleted [
+345 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-libvips-darwin-arm64'
+345 silly reify ]
+346 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-darwin-arm64
+347 silly reify mark deleted [
+347 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/sharp/node_modules/@img/sharp-darwin-arm64'
+347 silly reify ]
+348 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl
+349 silly reify mark deleted [
+349 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-musl'
+349 silly reify ]
+350 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc
+351 silly reify mark deleted [
+351 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-x64-msvc'
+351 silly reify ]
+352 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc
+353 silly reify mark deleted [
+353 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-win32-arm64-msvc'
+353 silly reify ]
+354 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu
+355 silly reify mark deleted [
+355 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-x64-gnu'
+355 silly reify ]
+356 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl
+357 silly reify mark deleted [
+357 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-musl'
+357 silly reify ]
+358 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu
+359 silly reify mark deleted [
+359 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-linux-arm64-gnu'
+359 silly reify ]
+360 verbose reify failed optional dependency /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64
+361 silly reify mark deleted [
+361 silly reify   '/Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web/node_modules/@next/swc-darwin-arm64'
+361 silly reify ]
+362 silly packumentCache corgi:https://registry.npmjs.org/update-browserslist-db cache-miss
+363 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+364 silly packumentCache corgi:https://registry.npmjs.org/nanoid cache-miss
+365 silly packumentCache corgi:https://registry.npmjs.org/cssesc cache-miss
+366 silly packumentCache corgi:https://registry.npmjs.org/browserslist cache-miss
+367 silly packumentCache corgi:https://registry.npmjs.org/baseline-browser-mapping cache-miss
+368 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-16.2.4.tgz. Extracting by manifest.
+369 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 2228ms
+370 silly audit report {
+370 silly audit report   postcss: [
+370 silly audit report     {
+370 silly audit report       id: 1117015,
+370 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+370 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+370 silly audit report       severity: 'moderate',
+370 silly audit report       vulnerable_versions: '<8.5.10',
+370 silly audit report       cwe: [Array],
+370 silly audit report       cvss: [Object]
+370 silly audit report     }
+370 silly audit report   ]
+370 silly audit report }
+371 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+372 http fetch GET 200 https://registry.npmjs.org/postcss 1603ms (cache hit)
+373 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:343873 disposed:false
+374 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+375 http fetch GET 200 https://registry.npmjs.org/cssesc 3676ms (cache miss)
+376 silly packumentCache corgi:https://registry.npmjs.org/cssesc set size:undefined disposed:false
+377 http fetch GET 200 https://registry.npmjs.org/next 590ms (cache hit)
+378 silly packumentCache corgi:https://registry.npmjs.org/next set size:24850257 disposed:false
+379 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db 6045ms (cache miss)
+380 silly packumentCache corgi:https://registry.npmjs.org/update-browserslist-db set size:undefined disposed:false
+381 http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping 6051ms (cache miss)
+382 silly packumentCache corgi:https://registry.npmjs.org/baseline-browser-mapping set size:undefined disposed:false
+383 http fetch GET 200 https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 2481ms (cache hit)
+384 http fetch GET 200 https://registry.npmjs.org/semver 6168ms (cache miss)
+385 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+386 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 133ms (cache hit)
+387 http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.27.tgz 73ms (cache hit)
+388 http fetch GET 200 https://registry.npmjs.org/nanoid 6216ms (cache miss)
+389 silly packumentCache corgi:https://registry.npmjs.org/nanoid set size:undefined disposed:false
+390 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 65ms (cache hit)
+391 http fetch GET 200 https://registry.npmjs.org/browserslist 6230ms (cache miss)
+392 silly packumentCache corgi:https://registry.npmjs.org/browserslist set size:undefined disposed:false
+393 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.12.tgz 47ms (cache hit)
+394 http fetch GET 200 https://registry.npmjs.org/browserslist/-/browserslist-4.28.2.tgz 39ms (cache hit)
+395 http fetch GET 200 https://registry.npmjs.org/next/-/next-16.2.4.tgz 104239ms (cache miss)
+396 silly CHANGE node_modules/@types/react
+397 silly CHANGE node_modules/@types/node
+398 silly CHANGE node_modules/@types/react-dom
+399 silly CHANGE node_modules/@tailwindcss/typography
+400 silly CHANGE node_modules/update-browserslist-db
+401 silly CHANGE node_modules/typescript
+402 silly CHANGE node_modules/tailwindcss
+403 silly CHANGE node_modules/semver
+404 silly ADD
+405 silly ADD
+406 silly ADD
+407 silly ADD
+408 silly ADD
+409 silly ADD
+410 silly ADD
+411 silly ADD
+412 silly ADD
+413 silly ADD
+414 silly ADD
+415 silly ADD
+416 silly ADD
+417 silly ADD
+418 silly ADD
+419 silly ADD
+420 silly ADD
+421 silly ADD
+422 silly ADD
+423 silly ADD
+424 silly ADD
+425 silly ADD
+426 silly CHANGE node_modules/remark-gfm
+427 silly CHANGE node_modules/react-markdown
+428 silly CHANGE node_modules/react-dom
+429 silly CHANGE node_modules/react
+430 silly CHANGE node_modules/postcss
+431 silly CHANGE node_modules/nanoid
+432 silly CHANGE node_modules/next
+433 silly CHANGE node_modules/lucide-react
+434 silly CHANGE node_modules/cssesc
+435 silly CHANGE node_modules/clsx
+436 silly CHANGE node_modules/browserslist
+437 silly CHANGE node_modules/baseline-browser-mapping
+438 silly CHANGE node_modules/autoprefixer
+439 silly CHANGE node_modules/@next/swc-linux-x64-musl
+440 silly CHANGE node_modules/@next/swc-win32-x64-msvc
+441 silly CHANGE node_modules/@next/swc-win32-arm64-msvc
+442 silly CHANGE node_modules/@next/swc-linux-x64-gnu
+443 silly CHANGE node_modules/@next/swc-linux-arm64-musl
+444 silly CHANGE node_modules/@next/swc-linux-arm64-gnu
+445 silly REMOVE node_modules/@img/sharp-libvips-linux-x64
+446 silly REMOVE node_modules/@img/sharp-libvips-linuxmusl-arm64
+447 silly CHANGE node_modules/@next/swc-darwin-arm64
+448 silly REMOVE node_modules/@img/sharp-win32-x64
+449 silly REMOVE node_modules/@img/sharp-win32-ia32
+450 silly REMOVE node_modules/@img/sharp-wasm32
+451 silly REMOVE node_modules/@img/sharp-win32-arm64
+452 silly REMOVE node_modules/@img/sharp-linuxmusl-x64
+453 silly REMOVE node_modules/@img/sharp-linuxmusl-arm64
+454 silly REMOVE node_modules/@img/sharp-linux-x64
+455 silly REMOVE node_modules/@img/sharp-linux-s390x
+456 silly REMOVE node_modules/@img/sharp-linux-riscv64
+457 silly REMOVE node_modules/@img/sharp-linux-ppc64
+458 silly REMOVE node_modules/@img/sharp-libvips-linuxmusl-x64
+459 silly REMOVE node_modules/@img/sharp-linux-arm64
+460 silly REMOVE node_modules/@img/sharp-linux-arm
+461 silly REMOVE node_modules/@img/sharp-libvips-linux-ppc64
+462 silly REMOVE node_modules/@img/sharp-libvips-linux-arm
+463 silly REMOVE node_modules/@img/sharp-libvips-linux-s390x
+464 silly REMOVE node_modules/@img/sharp-darwin-arm64
+465 silly REMOVE node_modules/@img/sharp-libvips-linux-riscv64
+466 silly REMOVE node_modules/@img/sharp-libvips-linux-arm64
+467 silly REMOVE node_modules/@img/sharp-libvips-darwin-arm64
+468 verbose cwd /Users/NUMTEMA/Downloads/durableflew_3_6_0_durablememory_stable_docs/apps/web
+469 verbose os Darwin 22.6.0
+470 verbose node v20.19.4
+471 verbose npm  v10.8.2
+472 verbose exit 0
+473 info ok
